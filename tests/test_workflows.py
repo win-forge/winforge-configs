@@ -13,9 +13,9 @@ WORKFLOWS_DIR = REPO_ROOT / ".github" / "workflows"
 
 
 def test_build_workflow_calls_winforge_reusable():
-    """build.yml must use phantomic12/winforge as a reusable workflow."""
+    """build.yml must use win-forge/winforge as a reusable workflow."""
     text = (WORKFLOWS_DIR / "build.yml").read_text()
-    assert "uses: phantomic12/winforge/" in text
+    assert "uses: win-forge/winforge/" in text
     assert "secrets: inherit" in text
 
 

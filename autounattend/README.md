@@ -12,7 +12,7 @@ Build workflow's render step looks for templates in this order:
 3. (fallback) winforge's vendored `base.xml`
 
 `{{PLACEHOLDER}}` tokens are rendered against GitHub Actions Secrets
-**on this repo** (not on phantomic12/winforge).
+**on this repo** (not on win-forge/winforge).
 
 ## Placeholder variables
 

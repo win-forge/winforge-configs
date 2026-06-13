@@ -1,6 +1,6 @@
 name: on-product-updated
 
-# Triggered by phantomic12/winforge when config/products.yaml changes
+# Triggered by win-forge/winforge when config/products.yaml changes
 # upstream. Receives a list of product names that changed; for each one,
 # finds matching profiles in config/profiles/ and triggers a build via
 # repository_dispatch.

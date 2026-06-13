@@ -1,6 +1,6 @@
 # WinForge Configs — Example Consumer Repo
 
-This is a **consumer** of [phantomic12/winforge](https://github.com/phantomic12/winforge).
+This is a **consumer** of [win-forge/winforge](https://github.com/win-forge/winforge).
 It contains the build configs and the workflow that calls winforge's
 reusable workflow. **You don't fork winforge itself** — you fork this
 repo (or use it as a template) and customize it.
@@ -19,7 +19,7 @@ repo (or use it as a template) and customize it.
 ```
 
 1. The `.github/workflows/build.yml` workflow in *this* repo calls
-   `phantomic12/winforge/.github/workflows/build.yml@v1` via `uses:`
+   `win-forge/winforge/.github/workflows/build.yml@v1` via `uses:`
 2. WinForge's reusable workflow checks out *this* repo for `config/`
    and `autounattend/`, then checks out itself for `scripts/`
 3. It builds the ISO, then uploads to Google Drive (if you've set
@@ -29,7 +29,7 @@ repo (or use it as a template) and customize it.
 
 ```bash
 # 1. Use this repo as a template (or fork it)
-gh repo create myorg/my-winforge-configs --template phantomic12/winforge-configs
+gh repo create myorg/my-winforge-configs --template win-forge/winforge-configs
 
 # 2. Add your secrets (RCLONE_CONF, ACCOUNTS_YAML, admin creds, product keys)
 gh secret set RCLONE_CONF -R myorg/my-winforge-configs < ~/.config/rclone/rclone.conf.b64
@@ -89,9 +89,9 @@ winforge-configs/
 WinForge is pinned to `v1` in `.github/workflows/build.yml`. To upgrade:
 
 ```yaml
-uses: phantomic12/winforge/.github/workflows/build.yml@v1   # stable
-uses: phantomic12/winforge/.github/workflows/build.yml@main # bleeding edge
-uses: phantomic12/winforge/.github/workflows/build.yml@<sha> # exact pin
+uses: win-forge/winforge/.github/workflows/build.yml@v1   # stable
+uses: win-forge/winforge/.github/workflows/build.yml@main # bleeding edge
+uses: win-forge/winforge/.github/workflows/build.yml@<sha> # exact pin
 ```
 
 Renovate, Dependabot, etc. will detect new tags/releases on winforge
@@ -108,6 +108,6 @@ gh api repos/myorg/my-winforge-configs/dispatches \
 
 ## See also
 
-- [phantomic12/winforge](https://github.com/phantomic12/winforge) — the tool repo (no need to fork)
+- [win-forge/winforge](https://github.com/win-forge/winforge) — the tool repo (no need to fork)
 - [UUP-dump](https://uupdump.net) — source of the UUP files
 - [UUP-dump converter](https://github.com/uup-dump/converter) — what winforge wraps
